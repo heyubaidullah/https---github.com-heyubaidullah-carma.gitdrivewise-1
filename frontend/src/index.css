@@ -1,0 +1,40 @@
+html
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply bg-gray-100 text-gray-800 font-sans;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+}
+
+a {
+    @apply text-red-600 hover:text-red-800 transition-colors duration-200;
+}
+
+button {
+    @apply bg-red-600 text-white font-semibold py-2 px-4 rounded shadow-md hover:bg-red-700 transition-colors duration-200;
+}
+
+.card {
+    @apply bg-white shadow-lg rounded-lg p-4 m-4;
+}
+
+.glassmorphic {
+    @apply backdrop-blur-lg bg-white/30 border border-white/20 rounded-lg;
+}
+
+.slider {
+    @apply w-full h-2 bg-gray-300 rounded-lg;
+}
+
+input {
+    @apply border border-gray-300 rounded-lg p-2 w-full;
+}
+
+.chart {
+    @apply bg-white shadow-lg rounded-lg p-4 m-4;
+}

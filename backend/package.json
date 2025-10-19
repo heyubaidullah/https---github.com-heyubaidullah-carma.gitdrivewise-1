@@ -1,0 +1,46 @@
+{
+  "name": "drivewise-backend",
+  "version": "1.0.0",
+  "description": "DriveWise - AI-powered Toyota Financing Advisor Backend",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc",
+    "db:create": "wrangler d1 create carma_db",
+    "db:migrate": "wrangler d1 execute carma_db --file=../database/schema.sql",
+    "db:seed": "wrangler d1 execute carma_db --file=../database/seed.sql",
+    "db:query": "wrangler d1 execute carma_db --command",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "itty-router": "^4.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240419.0",
+    "typescript": "^5.0.0",
+    "wrangler": "^3.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-airbnb-typescript": "^17.0.0",
+    "eslint-plugin-import": "^2.27.5",
+    "eslint-plugin-react": "^7.32.0",
+    "eslint-plugin-react-hooks": "^4.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/drivewise.git"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "typescript",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/drivewise/issues"
+  },
+  "homepage": "https://github.com/yourusername/drivewise#readme"
+}
